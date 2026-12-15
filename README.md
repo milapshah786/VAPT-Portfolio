@@ -9,6 +9,12 @@ Practice overview as of 15 December 2026. Career figures are self-reported. The 
 
 [Sample report](Security-Assessment.pdf) · [32-point review checklist](review-checklist.csv) · [27-item register](finding-register.csv) · [Interactive presentation](https://milapshah786.github.io/VAPT-Portfolio/)
 
+## AWS Cloud Configuration Review
+
+[Read the anonymized review](https://milapshah786.github.io/VAPT-Portfolio/cloud-review.html) · [Download the action register](cloud-review.csv)
+
+I consolidated 148 issues into 16 findings across identity, networking, storage, workloads and recovery. The review explains how I distinguished a permissive rule from confirmed public exposure and what evidence I would require before closure.
+
 ## Would I recommend release?
 
 I would hold the release until the team verifies record isolation. A screen change cannot establish that the service applies the right permissions. A high closure percentage can still conceal a critical defect.
