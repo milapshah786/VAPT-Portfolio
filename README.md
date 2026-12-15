@@ -9,11 +9,18 @@ Practice overview as of 15 December 2026. Career figures are self-reported. The 
 
 [Sample report](Security-Assessment.pdf) · [32-point review checklist](review-checklist.csv) · [27-item register](finding-register.csv) · [Interactive presentation](https://milapshah786.github.io/VAPT-Portfolio/)
 
-## AWS Cloud Configuration Review
+## Cloud configuration reviews
 
-[Read the anonymized review](https://milapshah786.github.io/VAPT-Portfolio/cloud-review.html) · [PDF report](AWS-Cloud-Review.pdf) · [Review checklist](cloud-checklist.csv) · [Download the action register](cloud-review.csv)
+[Explore the six reviews](https://milapshah786.github.io/VAPT-Portfolio/#cloud) · Three AWS and three Azure cases. The first review is anonymized. The other five use illustrative scenarios and proposed verification steps.
 
-I consolidated 148 issues into 16 findings across identity, networking, storage, workloads and recovery. The review explains how I distinguished a permissive rule from confirmed public exposure and what evidence I would require before closure.
+| Cloud | Review | Report | Checklist and findings |
+|---|---|---|---|
+| AWS | [Multi-service configuration](https://milapshah786.github.io/VAPT-Portfolio/cloud-review.html) | [PDF](AWS-Cloud-Review.pdf) | [Checklist](cloud-checklist.csv) · [Register](cloud-review.csv) |
+| AWS | [Production release permissions](https://milapshah786.github.io/VAPT-Portfolio/#aws-release) | [PDF](aws-release.pdf) | [CSV](aws-release.csv) |
+| AWS | [Order recovery and backups](https://milapshah786.github.io/VAPT-Portfolio/#aws-recovery) | [PDF](aws-recovery.pdf) | [CSV](aws-recovery.csv) |
+| Azure | [Workforce and guest access](https://milapshah786.github.io/VAPT-Portfolio/#azure-access) | [PDF](azure-access.pdf) | [CSV](azure-access.csv) |
+| Azure | [Patient portal configuration](https://milapshah786.github.io/VAPT-Portfolio/#azure-app) | [PDF](azure-app.pdf) | [CSV](azure-app.csv) |
+| Azure | [Finance exports and retention](https://milapshah786.github.io/VAPT-Portfolio/#azure-data) | [PDF](azure-data.pdf) | [CSV](azure-data.csv) |
 
 ## Would I recommend release?
 
