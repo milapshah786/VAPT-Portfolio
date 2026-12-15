@@ -1,0 +1,28 @@
+ID,Source rating,Theme,Generalized observation,Remediation and acceptance,Original closure,Simulated retest only
+F01,Critical,Role boundaries,A restricted role could create administrative records.,Centralize role decisions. Confirm only approved roles can create records.,Unverified,Verified
+F02,Critical,Record privacy,The service did not consistently enforce record ownership.,Scope every read to the caller. Verify isolation across two fictional workspaces.,Unverified,Open
+F03,Critical,Second-factor enforcement,The sign-in flow could grant access without completed verification.,Require a verified second factor before session issuance. Retain the decision log.,Unverified,Verified
+F04,Critical,Environment isolation,Staging contained operational records.,Replace copied data with synthetic fixtures. Verify purge and refresh controls.,Unverified,Verified
+F05,High,Stored content,Saved user text could change a later viewer’s page.,Use contextual encoding. Confirm saved text remains inert in every view.,Unverified,Verified
+F06,High,Session lifecycle,Session identity could persist across authentication.,Rotate identifiers on sign-in. Confirm the old session has no authority.,Unverified,Verified
+F07,High,Application framework,The reported framework version raised maintenance concerns.,Verify vendor support and backports. Record the supported build.,Unverified,Pending
+F08,High,Server runtime,The runtime appeared to be outside its expected update cycle.,Confirm actual package status and document the upgrade decision.,Unverified,Verified
+F09,High,Web service,The server version warranted a patch review.,Reconcile the installed build with vendor advisories and retain patch records.,Unverified,Verified
+F10,High,Administrative functions,Several management functions lacked consistent role checks.,Use a shared authorization policy. Verify the complete role matrix.,Unverified,Verified
+F11,High,Schedule confidentiality,A shared calendar exposed more information than intended.,Minimize published fields and verify recipient permissions.,Unverified,Verified
+F12,Medium,Diagnostic information,A diagnostic page exposed runtime details.,Remove the page from distributed builds and verify deployment contents.,Unverified,Verified
+F13,Medium,Reflected content,Request-derived text could influence page behavior.,Encode output for its rendering context. Confirm it displays only as text.,Unverified,Verified
+F14,Medium,Markup handling,User content could change visible page structure.,Restrict rich text to approved formats. Verify layout integrity.,Unverified,Verified
+F15,Medium,Style handling,User content could alter visual presentation.,Use controlled presentation tokens and confirm consistent rendering.,Unverified,Verified
+F16,Medium,Account recovery limits,Password recovery requests lacked adequate volume limits.,Adopt request budgets and monitor recovery events for unexpected volume.,Unverified,Pending
+F17,Medium,Client state integrity,The interface could show a success state inconsistent with server data.,Render confirmed service state. Reconcile the display with the audit record.,Unverified,Verified
+F18,Low,Verbose error output,Internal implementation details appeared in errors.,Return generic errors and retain technical detail in restricted logs.,Unverified,Verified
+F19,Low,Service metadata,Responses disclosed unnecessary platform details.,Minimize banners and verify the production response standard.,Unverified,Verified
+F20,Low,Frame protection,The browser lacked an explicit embedding restriction.,Set approved framing rules and verify legitimate embedding only.,Unverified,Verified
+F21,Low,Transport policy,The site lacked a persistent encrypted transport policy.,Validate HTTPS coverage before rolling out HSTS.,Unverified,Verified
+F22,Low,Content policy,Browser resource restrictions were absent.,Stage a content security policy and review violations before enforcement.,Unverified,Pending
+F23,Low,Origin policy,The cross-origin policy relied on an unsuitable trust signal.,Review approved origins and validate rejection of untrusted contexts.,Unverified,Verified
+F24,Low,Cookie transport,A cookie lacked the secure transport flag.,Apply Secure where required and review every issuance path.,Unverified,Verified
+F25,Low,Browser dependencies,A client library required a maintenance review.,Update the inventory and confirm a supported version after regression tests.,Unverified,Verified
+F26,Low,External navigation,New browser tabs retained an unnecessary link to the original page.,Isolate external navigation and verify browser behavior.,Unverified,Verified
+F27,Low,URL construction,Generated links may depend on untrusted host information.,Use a configured canonical origin. Verify generated links against policy.,Unverified,Open
