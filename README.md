@@ -11,7 +11,7 @@ Practice overview as of 15 December 2026. Career figures are self-reported. The 
 
 ## AWS Cloud Configuration Review
 
-[Read the anonymized review](https://milapshah786.github.io/VAPT-Portfolio/cloud-review.html) · [Download the action register](cloud-review.csv)
+[Read the anonymized review](https://milapshah786.github.io/VAPT-Portfolio/cloud-review.html) · [PDF report](AWS-Cloud-Review.pdf) · [Review checklist](cloud-checklist.csv) · [Download the action register](cloud-review.csv)
 
 I consolidated 148 issues into 16 findings across identity, networking, storage, workloads and recovery. The review explains how I distinguished a permissive rule from confirmed public exposure and what evidence I would require before closure.
 
