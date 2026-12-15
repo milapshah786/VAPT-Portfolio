@@ -19,49 +19,49 @@ The detailed register contains 4 Critical, 7 High, 6 Medium and 10 Low observati
 
 ## Selected project briefs
 
-### Multi-role operations portal — Web + API
+### Multi-role operations portal (Web + API)
 
 *Generalized report* · **Can a restricted user make decisions reserved for an administrator?**
 
 I separate what the interface displays from what the service permits. The review found inconsistent role and ownership decisions. Require a signed role matrix and independent retest before release.
 
-### Employee offboarding — Internal applications
+### Employee offboarding (Internal applications)
 
 *Illustrative* · **Does deactivation in the central directory end access everywhere?**
 
 Reconcile a fictional departure roster with application accounts. An active local account would remain a separate exception. Record the effective exit time and the last revocation across every system.
 
-### Office and cloud connectivity — Network
+### Office and cloud connectivity (Network)
 
 *Illustrative* · **Do approved network boundaries match actual business needs?**
 
 Compare the authorized traffic matrix, rule ownership and change approvals. Separate expired exceptions from approved service dependencies. Require a business owner and expiry for each remaining exception.
 
-### SaaS tenant privacy — Web + API
+### SaaS tenant privacy (Web + API)
 
 *Illustrative* · **Can a team export only the records it owns?**
 
 Compare export fields and recipients with the privacy matrix. A correctly filtered screen does not guarantee that a background export has the same restrictions. Require tenant and field-level review evidence for the export itself.
 
-### Expense approvals — Internal applications
+### Expense approvals (Internal applications)
 
 *Illustrative* · **Can the same individual initiate and approve a payment?**
 
 Compare delegation records, effective permissions and approval history. Two job titles can still resolve to one user. Confirm that the service records two independent decisions.
 
-### Infrastructure patch assurance — Network
+### Infrastructure patch assurance (Network)
 
 *Illustrative* · **Is a reported service version enough to request an emergency patch?**
 
 Reconcile vendor support notices with installed package revisions and backport records. A banner alone can overstate exposure. Request build evidence and track unsupported software separately.
 
-### Account recovery — Web + API
+### Account recovery (Web + API)
 
 *Illustrative* · **When does a recovered account regain full authority?**
 
 Compare the identity policy with recorded verification events and the service state. Include expiry and revocation expectations. Sign off only when the full recovery journey matches policy.
 
-### Customer support access — Internal applications
+### Customer support access (Internal applications)
 
 *Illustrative* · **Does temporary support access actually expire?**
 
