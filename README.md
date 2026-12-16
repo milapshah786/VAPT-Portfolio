@@ -5,7 +5,7 @@
 # Milap Shah | Security assessment portfolio
 
 **6+ years in cybersecurity · 250+ assessments across web, internal applications and networks**  
-Practice overview as of 15 December 2026. Career figures are self-reported. The examples below illustrate selected work and do not constitute an engagement ledger.
+Selected anonymized and generalized work, alongside explicitly labelled illustrative scenarios.
 
 [Sample report](Security-Assessment.pdf) · [32-point review checklist](review-checklist.csv) · [27-item register](finding-register.csv) · [Interactive presentation](https://milapshah786.github.io/VAPT-Portfolio/)
 
@@ -22,13 +22,11 @@ Practice overview as of 15 December 2026. Career figures are self-reported. The 
 | Azure | [Patient portal configuration](https://milapshah786.github.io/VAPT-Portfolio/#azure-app) | [PDF](azure-app.pdf) | [CSV](azure-app.csv) |
 | Azure | [Finance exports and retention](https://milapshah786.github.io/VAPT-Portfolio/#azure-data) | [PDF](azure-data.pdf) | [CSV](azure-data.csv) |
 
-## Would I recommend release?
+## Sample engagement: release decision
 
-I would hold the release until the team verifies record isolation. A screen change cannot establish that the service applies the right permissions. A high closure percentage can still conceal a critical defect.
+The generalized assessment contains 4 Critical, 7 High, 6 Medium and 10 Low findings. Original closure is unverified. Hold release until critical access boundaries are independently validated.
 
-![Severity distribution and simulated retest](overview.svg)
-
-The detailed register contains 4 Critical, 7 High, 6 Medium and 10 Low observations. Its summary differed by one High versus Medium classification. The detailed rows govern this analysis. The source did not establish closure. The 22 verified, 3 pending and 2 open outcomes are a fictional retest exercise.
+[Classified technical register](findings.html) · [CSV](technical-findings.csv). Classifications are editorial mappings from generalized source descriptions; CVSS vectors are not assigned without evidence. The original report and register remain unchanged.
 
 ## Selected project briefs
 
@@ -85,7 +83,7 @@ Compare delegation windows with role and activity records. Require approval for 
 - **Early practice · Build a reliable baseline.** I started with asset coverage, configuration reviews and web checklists. My forensic background made me record where each observation came from.
 - **As applications grew · Review the complete workflow.** I added role and ownership matrices. For example, a user may be unable to change a record on screen while a background operation still has broader authority.
 - **Cloud and SaaS · Follow the data across systems.** I expanded the review to tenant boundaries, exports, service identities and staging data. I separate customer responsibilities from provider controls.
-- **15 December 2026 · Make remediation verifiable.** I now define closure criteria before handover. I link the original observation to a build, decision record and independent retest. For AI features, I also compare generated claims with the authoritative application state.
+- **Current practice · Make remediation verifiable.** I now define closure criteria before handover. I link the original observation to a build, decision record and independent retest. For AI features, I also compare generated claims with the authoritative application state.
 
 ## Methods and tools
 
@@ -110,6 +108,10 @@ The interactive presentation opens in a browser. No installation is required.
 
 Open index.html in a browser or publish from the main branch root with GitHub Pages.
 
+
+## Contact
+
+[Email](mailto:milapshah1412@gmail.com) · [LinkedIn](https://www.linkedin.com/in/milapshah1412/) · [GitHub](https://github.com/milapshah786)
 
 ## More work
 

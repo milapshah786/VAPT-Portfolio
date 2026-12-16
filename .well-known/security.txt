@@ -1,0 +1,4 @@
+Contact: mailto:milapshah1412@gmail.com
+Expires: 2027-12-15T23:59:00Z
+Preferred-Languages: en
+Canonical: https://milapshah786.github.io/VAPT-Portfolio/.well-known/security.txt

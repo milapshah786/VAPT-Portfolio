@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://milapshah786.github.io/VAPT-Portfolio/sitemap.xml
