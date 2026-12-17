@@ -116,3 +116,7 @@ Open index.html in a browser or publish from the main branch root with GitHub Pa
 ## More work
 
 [Compliance](https://milapshah786.github.io/Compliance-GRC/) · [Tools](https://milapshah786.github.io/AI-Automation-Tools/) · [AI/LLM](https://milapshah786.github.io/AI-LLM-Security-Testing/)
+
+## Expanded project library
+
+[View the detailed VAPT & Cloud case studies](https://milapshah786.github.io/VAPT-Portfolio/case-studies.html#library). Each entry distinguishes original source evidence from illustrative acceptance criteria, and records control objectives, potential assessment challenges and recommended defensive resolutions. No new client results or independent retest outcomes are claimed.
